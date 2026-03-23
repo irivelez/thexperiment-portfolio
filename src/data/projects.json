@@ -1,0 +1,481 @@
+[
+  {
+    "id": "ai-research-paper",
+    "name": "AI Research Paper",
+    "chapter": 2,
+    "chapter_name": "The Leap",
+    "date": "2023-10",
+    "one_liner": "Research paper exploring AI as a general-purpose technology driving economic growth, with focus on intangible assets in economic transition.",
+    "what_i_learned": "This paper opened my eyes to AI. At Hanken, near the North Pole, I gained access to ArXiv, discovered Hinton, Brynjolfsson, the Stanford AI Index — and realized I was standing in front of something different.",
+    "featured": true,
+    "status": "experiment",
+    "tags": ["research", "economics", "ai-theory"],
+    "tech": ["R", "HTML"],
+    "key_tools": ["ArXiv", "Stanford AI Index"],
+    "ai_concepts": ["AI as general-purpose technology", "economic impact of AI", "intangible assets"],
+    "links": {
+      "github": "https://github.com/irivelez/AI_Research_Paper"
+    }
+  },
+  {
+    "id": "ps3-predicting-poverty",
+    "name": "Predicting Poverty in Colombia",
+    "chapter": 2,
+    "chapter_name": "The Leap",
+    "date": "2023-07",
+    "one_liner": "Machine learning models to predict poverty classification in Colombia using national survey data.",
+    "what_i_learned": "ML applied to real socioeconomic problems in my own country. The analytical rigor from this era became the foundation for everything that came after.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["machine-learning", "economics", "colombia"],
+    "tech": ["R"],
+    "key_tools": ["RStudio", "Kaggle"],
+    "ai_concepts": ["supervised learning", "classification", "feature engineering"],
+    "links": {
+      "github": "https://github.com/irivelez/PS3_Predicting_Poverty"
+    }
+  },
+  {
+    "id": "ai-experiments",
+    "name": "AI Experiments",
+    "chapter": 3,
+    "chapter_name": "First Experiments",
+    "date": "2024-03",
+    "one_liner": "Baby steps with the OpenAI API. My first scripts calling an LLM programmatically.",
+    "what_i_learned": "The moment I realized I could talk to an AI through code, not just a chat window. Everything changed.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["openai", "first-steps", "api"],
+    "tech": ["Python", "Jupyter Notebook"],
+    "key_tools": ["OpenAI API", "Jupyter"],
+    "ai_concepts": ["LLM API calls", "prompt engineering", "completions"],
+    "links": {
+      "github": "https://github.com/irivelez/AI-Experiments"
+    }
+  },
+  {
+    "id": "ari",
+    "name": "Ari",
+    "chapter": 3,
+    "chapter_name": "First Experiments",
+    "date": "2024-05",
+    "one_liner": "My first RAG assistant — MongoDB vector search over 19 World Economic Forum reports. I didn't know what I was doing, but it worked.",
+    "what_i_learned": "The answers were accurate. I fed it WEF reports and it could synthesize insights across documents. This was my first 'it actually works' moment with AI. The repo is gone, but the memory isn't.",
+    "featured": true,
+    "status": "experiment",
+    "ghost": true,
+    "tags": ["rag", "mongodb", "vector-search", "first-milestone"],
+    "tech": ["Python", "MongoDB", "Google Genkit"],
+    "key_tools": ["MongoDB Atlas", "Vector Search", "Google Genkit"],
+    "ai_concepts": ["RAG", "vector embeddings", "semantic search", "document retrieval"],
+    "links": {}
+  },
+  {
+    "id": "my-first-app",
+    "name": "My First App",
+    "chapter": 3,
+    "chapter_name": "First Experiments",
+    "date": "2024-11",
+    "one_liner": "First app built with Cursor — consumed the Spotify API. My introduction to backends, APIs, and how apps actually work.",
+    "what_i_learned": "For the first time, I used an API. I was an early Cursor adopter. I didn't understand everything, but I started to see how the pieces fit together.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["cursor", "api", "spotify", "first-app"],
+    "tech": ["Node.js", "Express", "Spotify API"],
+    "key_tools": ["Cursor"],
+    "ai_concepts": ["AI-assisted coding", "vibe coding"],
+    "links": {
+      "github": "https://github.com/irivelez/My-first-app"
+    }
+  },
+  {
+    "id": "knowledge-navigator",
+    "name": "Knowledge Navigator",
+    "chapter": 3,
+    "chapter_name": "First Experiments",
+    "date": "2024-11",
+    "one_liner": "AI-powered news aggregator — fetches from TechCrunch, MIT Tech Review, Ars Technica, summarizes with BART, extracts insights with Gemma.",
+    "what_i_learned": "My first real Python app with multiple AI models working together. HuggingFace opened a world beyond just calling OpenAI.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["news", "huggingface", "nlp", "streamlit"],
+    "tech": ["Python", "Streamlit", "HuggingFace", "SQLite"],
+    "key_tools": ["HuggingFace Inference API", "Streamlit"],
+    "ai_concepts": ["text summarization", "BART", "Gemma", "open-source models", "RSS + AI"],
+    "links": {
+      "github": "https://github.com/irivelez/knowledge_navigator"
+    }
+  },
+  {
+    "id": "aifeedbackpulse",
+    "name": "AIFeedbackPulse",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-03",
+    "one_liner": "Feedback questionnaire app to understand tech debt from companies. Built on Replit, struggling to make a simple form work.",
+    "what_i_learned": "My first Replit experiment. I was trying to solve a real problem — understanding what companies needed — before I had the tools to build fast.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["replit", "feedback", "tech-debt"],
+    "tech": ["TypeScript", "React", "Express", "PostgreSQL"],
+    "key_tools": ["Replit"],
+    "ai_concepts": [],
+    "links": {
+      "github": "https://github.com/irivelez/AIFeedbackPulse",
+      "replit": "https://replit.com/@irinavelez/AIFeedbackPulse"
+    }
+  },
+  {
+    "id": "techcompass",
+    "name": "TechCompass",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-03",
+    "one_liner": "AI research platform for IT professionals — 5 specialized assistant modes powered by Perplexity AI, focused on telco infrastructure.",
+    "what_i_learned": "My corporate telecom background met AI tools for the first time. I could build a tool that would have taken a team months, in days.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["replit", "perplexity", "telco", "research"],
+    "tech": ["TypeScript", "React", "Perplexity AI", "PostgreSQL"],
+    "key_tools": ["Replit", "Perplexity AI"],
+    "ai_concepts": ["AI-powered search", "specialized assistants", "domain-specific AI"],
+    "links": {
+      "github": "https://github.com/irivelez/TechCompass",
+      "replit": "https://replit.com/@irinavelez/TechCompass"
+    }
+  },
+  {
+    "id": "introduccion-ia",
+    "name": "Introduccion a la IA",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-06",
+    "one_liner": "My first AI course — interactive HTML apps explaining fundamental AI concepts, entirely in Spanish.",
+    "what_i_learned": "Teaching is the best way to learn. Building this course forced me to actually understand the concepts I'd been using as black boxes.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["education", "spanish", "ai-fundamentals"],
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "key_tools": [],
+    "ai_concepts": ["AI fundamentals", "neural networks", "machine learning basics"],
+    "links": {
+      "github": "https://github.com/irivelez/Introduccion-IA"
+    }
+  },
+  {
+    "id": "research-crew",
+    "name": "Research Crew",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-08",
+    "one_liner": "First multi-agent system — a Researcher agent (Perplexity) gathers info, an Analyst agent (GPT-4) synthesizes professional reports.",
+    "what_i_learned": "After AI Dev 2025 with Andrew Ng, I knew multi-agent was the future. This was my first proof. Two agents collaborating produced better results than either alone.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["crewai", "multi-agent", "perplexity", "research"],
+    "tech": ["Python", "CrewAI", "Perplexity API", "OpenAI"],
+    "key_tools": ["CrewAI", "Perplexity API", "OpenAI API"],
+    "ai_concepts": ["multi-agent systems", "agent orchestration", "task delegation", "agent collaboration"],
+    "links": {
+      "github": "https://github.com/irivelez/research_crew"
+    }
+  },
+  {
+    "id": "lovable-clone",
+    "name": "Lovable Clone",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-08",
+    "one_liner": "Learning Claude Code by attempting to clone Lovable — real-time streaming code generation with Docker.",
+    "what_i_learned": "This was my entry point to Claude Code and the Claude Code SDK. The tool that would change everything for me.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["claude-code", "code-generation", "streaming"],
+    "tech": ["TypeScript", "Claude Code SDK", "Docker", "Express"],
+    "key_tools": ["Claude Code", "Claude Code SDK", "Docker"],
+    "ai_concepts": ["AI code generation", "streaming responses", "autonomous coding"],
+    "links": {
+      "github": "https://github.com/irivelez/lovable-clone"
+    }
+  },
+  {
+    "id": "web-search-rag-chat",
+    "name": "Web Search RAG Chat",
+    "chapter": 4,
+    "chapter_name": "The Awakening",
+    "date": "2025-09",
+    "one_liner": "Enhanced RAG app combining PDF analysis with real-time web search. My most starred project.",
+    "what_i_learned": "RAG had evolved massively since Ari. This time I understood what I was building. Combining document knowledge with live web data was the unlock.",
+    "featured": true,
+    "status": "shipped",
+    "tags": ["rag", "web-search", "pdf", "nlp"],
+    "tech": ["Python"],
+    "key_tools": [],
+    "ai_concepts": ["RAG", "hybrid search", "PDF parsing", "real-time web retrieval", "grounded generation"],
+    "links": {
+      "github": "https://github.com/irivelez/web-search-rag-chat"
+    }
+  },
+  {
+    "id": "thexperiment",
+    "name": "TheXperiment",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-09",
+    "one_liner": "I didn't want to invent problems that didn't exist. So I asked LinkedIn what people needed and built solutions live, every Friday.",
+    "what_i_learned": "Building for others teaches you faster than building for yourself. The 7 experiments that came from this proved I could ship, even when I didn't have a product of my own yet.",
+    "featured": true,
+    "status": "shipped",
+    "tags": ["build-in-public", "live-coding", "luma", "community"],
+    "tech": ["HTML", "CSS", "JavaScript"],
+    "key_tools": ["Luma", "LinkedIn", "GitHub Pages"],
+    "ai_concepts": ["build in public", "community-driven development"],
+    "links": {
+      "github": "https://github.com/irivelez/thexperiment",
+      "live": "https://thexperiment.dev",
+      "luma": "https://luma.com/thexperiment?k=c"
+    }
+  },
+  {
+    "id": "route-optimization",
+    "name": "Delivery Route Optimizer",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-09",
+    "one_liner": "Route optimization for Bogota delivery services. Part of the 7 live experiments.",
+    "what_i_learned": "Real logistics problems in LATAM cities are messy. The algorithm worked, but the real challenge is always the data.",
+    "featured": false,
+    "status": "experiment",
+    "series": "thexperiment",
+    "tags": ["logistics", "optimization", "bogota", "latam"],
+    "tech": ["Python"],
+    "key_tools": [],
+    "ai_concepts": ["optimization algorithms", "route planning"],
+    "links": {
+      "github": "https://github.com/irivelez/route_optimization"
+    }
+  },
+  {
+    "id": "beer-market-analyst",
+    "name": "LATAM Beer Market Analyst",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-10",
+    "one_liner": "CrewAI-powered market research for the LATAM beer industry. Part of the 7 live experiments.",
+    "what_i_learned": "Multi-agent systems can do market research that would take a consultant weeks. But the prompt engineering matters more than the framework.",
+    "featured": false,
+    "status": "experiment",
+    "series": "thexperiment",
+    "tags": ["crewai", "market-research", "latam", "multi-agent"],
+    "tech": ["Python", "CrewAI"],
+    "key_tools": ["CrewAI"],
+    "ai_concepts": ["multi-agent research", "automated market analysis"],
+    "links": {
+      "github": "https://github.com/irivelez/BeerMarket_Analyst"
+    }
+  },
+  {
+    "id": "tracking-system",
+    "name": "LATAM Vessel Tracking",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-10",
+    "one_liner": "Maritime vessel tracking system for LATAM logistics. Part of the 7 live experiments.",
+    "what_i_learned": "Shipping and logistics in LATAM is underserved by tech. Even a basic tracking system solves real pain.",
+    "featured": false,
+    "status": "experiment",
+    "series": "thexperiment",
+    "tags": ["logistics", "maritime", "tracking", "latam"],
+    "tech": ["Python"],
+    "key_tools": [],
+    "ai_concepts": [],
+    "links": {
+      "github": "https://github.com/irivelez/tracking_system"
+    }
+  },
+  {
+    "id": "pet-travel-guide",
+    "name": "Pet Travel Guide",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-11",
+    "one_liner": "App that finds international pet travel requirements by country. Part of the 7 live experiments.",
+    "what_i_learned": "Someone on LinkedIn had this exact problem. I built it in one session. That's the power of asking people what they need.",
+    "featured": false,
+    "status": "experiment",
+    "series": "thexperiment",
+    "tags": ["travel", "pets", "regulations", "community-driven"],
+    "tech": ["TypeScript"],
+    "key_tools": [],
+    "ai_concepts": ["AI-powered data extraction"],
+    "links": {
+      "github": "https://github.com/irivelez/PetTravelGuide"
+    }
+  },
+  {
+    "id": "inmuebles-col-bot",
+    "name": "LATAM Real Estate Bot",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-11",
+    "one_liner": "Telegram bot for real estate listings in LATAM, powered by n8n + OpenAI + Supabase. Part of the 7 live experiments.",
+    "what_i_learned": "n8n made automation accessible but limited. I was starting to outgrow no-code tools and needed more control.",
+    "featured": false,
+    "status": "experiment",
+    "series": "thexperiment",
+    "tags": ["telegram", "real-estate", "n8n", "supabase", "latam"],
+    "tech": ["PLpgSQL", "n8n", "OpenAI", "Supabase"],
+    "key_tools": ["n8n", "Supabase", "Telegram Bot API", "OpenAI API"],
+    "ai_concepts": ["chatbot", "no-code AI automation", "NLP for real estate"],
+    "links": {
+      "github": "https://github.com/irivelez/inmuebles_col_bot"
+    }
+  },
+  {
+    "id": "ai-signal",
+    "name": "AI Signal",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-11",
+    "one_liner": "n8n workflow to curate AI news from Reddit and HN. My frustrated attempt at building a news curation system.",
+    "what_i_learned": "The idea was right — I needed an AI signal detector. But n8n wasn't the right tool. This frustration eventually led to building the content engine in SF.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["n8n", "news-curation", "reddit", "hackernews"],
+    "tech": ["n8n"],
+    "key_tools": ["n8n", "Reddit API", "HN API"],
+    "ai_concepts": ["AI signal detection", "content curation", "automated analysis"],
+    "links": {
+      "github": "https://github.com/irivelez/ai_signal"
+    }
+  },
+  {
+    "id": "redin",
+    "name": "Redin",
+    "chapter": 5,
+    "chapter_name": "TheXperiment",
+    "date": "2025-12",
+    "one_liner": "WhatsApp bot for building maintenance — my first project with a real SMB client. Classifies requests, generates work orders, dashboard.",
+    "what_i_learned": "Working with a real small business is completely different from building experiments. This was the first time someone actually needed what I built.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["whatsapp", "smb", "maintenance", "claude", "first-client"],
+    "tech": ["TypeScript", "Claude Haiku", "Whisper", "Vercel"],
+    "key_tools": ["Claude API", "Whisper", "Meta WhatsApp Cloud API", "Vercel"],
+    "ai_concepts": ["NLP classification", "speech-to-text", "AI for SMBs", "WhatsApp AI bot"],
+    "links": {
+      "github": "https://github.com/irivelez/redin"
+    }
+  },
+  {
+    "id": "geo-borehole-analyzer",
+    "name": "Geo Borehole Analyzer",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-01",
+    "one_liner": "Multi-agent geoscience tool — two AI expert agents (geotechnical + AI) collaborated to build this borehole visualization app. I didn't vibe-code it, the agents did.",
+    "what_i_learned": "I was teaching my brother (a geotechnical engineer) how to use AI. The AI expert agent literally built the app. This was the first time I saw multi-agent orchestration produce real output.",
+    "featured": false,
+    "status": "shipped",
+    "tags": ["multi-agent", "geoscience", "streamlit", "family"],
+    "tech": ["Python", "Streamlit", "Plotly", "Pandas"],
+    "key_tools": ["Claude Code"],
+    "ai_concepts": ["multi-agent orchestration", "domain-expert agents", "AI-built applications", "agent collaboration"],
+    "links": {
+      "github": "https://github.com/irivelez/geo-borehole-analyzer"
+    }
+  },
+  {
+    "id": "offensive-security",
+    "name": "AI Security Workshop",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-01",
+    "one_liner": "3 hands-on AI attack vector workshops: prompt injection on resume screening, memory poisoning via vector DB, MCP tool description poisoning.",
+    "what_i_learned": "My first live project at Frontier Tower in SF. Built in one day. If you understand how AI breaks, you understand how to build it better.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["security", "prompt-injection", "mcp", "frontier-tower", "sf"],
+    "tech": ["Svelte"],
+    "key_tools": ["Claude Code", "MCP"],
+    "ai_concepts": ["prompt injection", "memory poisoning", "vector DB attacks", "MCP tool poisoning", "AI red-teaming"],
+    "links": {
+      "github": "https://github.com/irivelez/offensive-security"
+    }
+  },
+  {
+    "id": "towermind",
+    "name": "TowerMind",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-03",
+    "one_liner": "Physical AI concierge robot for Frontier Tower — 3-wheel robot with iPhone, ElevenLabs voice, Claude brain. People walk up and talk to the building.",
+    "what_i_learned": "Built at a hackathon in 24 hours. Hardware + voice AI + LLM in one weekend. In SF, you can build things that feel like science fiction.",
+    "featured": true,
+    "status": "shipped",
+    "tags": ["robotics", "voice-ai", "hackathon", "frontier-tower", "sf", "elevenlabs"],
+    "tech": ["Next.js", "ElevenLabs", "Claude", "ROS 2", "Raspberry Pi"],
+    "key_tools": ["ElevenLabs", "Claude API", "ROS 2", "Vercel"],
+    "ai_concepts": ["voice AI", "embodied AI", "conversational agents", "hardware + LLM integration"],
+    "links": {
+      "github": "https://github.com/irivelez/towermind",
+      "live": "https://towermind.thexperiment.dev"
+    }
+  },
+  {
+    "id": "agentforge-economy",
+    "name": "AgentForge Economy",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-03",
+    "one_liner": "Solana hackathon project — 5 AI agents buy and sell skills via Metaplex Agent Registry with x402 payments. Agent-as-a-Service economy.",
+    "what_i_learned": "Blockchain + AI agents = a new economic primitive. Built at a hackathon, pushed the boundaries of what agents can do autonomously.",
+    "featured": false,
+    "status": "experiment",
+    "tags": ["solana", "hackathon", "metaplex", "blockchain", "multi-agent"],
+    "tech": ["TypeScript", "Solana", "Metaplex"],
+    "key_tools": ["Solana", "Metaplex", "x402"],
+    "ai_concepts": ["agent economy", "autonomous agents", "agent-to-agent transactions", "AI + blockchain"],
+    "links": {
+      "github": "https://github.com/irivelez/agentforge-economy"
+    }
+  },
+  {
+    "id": "pitch-pulse",
+    "name": "PitchPulse",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-03",
+    "one_liner": "Voice AI advisory board — pitch your startup in 60 seconds and get roasted by AI personas of Paul Graham, Ben Horowitz, and Marc Andreessen.",
+    "what_i_learned": "Gemini Live API enables speech-to-speech AI that feels human. Voice is the next frontier for AI applications. This is live and people are using it.",
+    "featured": true,
+    "status": "active",
+    "tags": ["voice-ai", "gemini", "pitch", "founders", "sf"],
+    "tech": ["Python", "FastAPI", "React", "Gemini Live API", "Google Cloud Run"],
+    "key_tools": ["Gemini Live API", "Google Cloud Run", "Claude Code"],
+    "ai_concepts": ["speech-to-speech AI", "voice agents", "AI personas", "real-time voice processing"],
+    "links": {
+      "github": "https://github.com/irivelez/pitch-pulse",
+      "live": "https://pitch-pulse-vmqeaehnja-uc.a.run.app"
+    }
+  },
+  {
+    "id": "techpulse",
+    "name": "TechPulse",
+    "chapter": 6,
+    "chapter_name": "The Acceleration",
+    "date": "2026-03",
+    "one_liner": "Daily AI intelligence briefing for LATAM professionals. Live at techpulse.lat.",
+    "what_i_learned": "From ai_signal (frustrated n8n workflow) to content-engine (unsuccessful but ambitious) to this — a live product people actually visit daily.",
+    "featured": false,
+    "status": "active",
+    "tags": ["news", "latam", "daily-briefing", "content"],
+    "tech": ["Next.js", "TypeScript", "Vercel"],
+    "key_tools": ["Vercel", "Claude Code"],
+    "ai_concepts": ["AI content curation", "automated briefings", "ISR"],
+    "links": {
+      "github": "https://github.com/irivelez/techpulse",
+      "live": "https://techpulse.lat"
+    }
+  }
+]
