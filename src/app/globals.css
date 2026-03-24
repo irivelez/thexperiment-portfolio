@@ -101,6 +101,11 @@ body::after {
   transform: translateY(0);
 }
 
+/* Chapter hero editorial treatment */
+.chapter-hero-img {
+  filter: saturate(0.8) contrast(1.1) brightness(0.85);
+}
+
 /* Chapter divider sweep */
 .chapter-divider {
   height: 1px;

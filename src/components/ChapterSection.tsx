@@ -2,6 +2,7 @@
 
 import { Chapter } from "@/data/chapters";
 import { Project } from "@/data/types";
+import { ChapterHero } from "./ChapterHero";
 import { ProjectCard } from "./ProjectCard";
 import { ProjectListItem } from "./ProjectListItem";
 
@@ -19,10 +20,16 @@ export function ChapterSection({ chapter, projects, isLast }: ChapterSectionProp
     <section
       id={chapter.slug}
       data-chapter={chapter.id}
-      className="relative py-24 md:py-32 lg:py-40 px-6 md:px-16 lg:px-24"
+      className="relative pt-16 md:pt-24 lg:pt-32 pb-24 md:pb-32 lg:pb-40"
     >
-      {/* Chapter header */}
-      <div className="max-w-5xl mx-auto">
+      {/* Chapter hero image */}
+      <ChapterHero
+        chapterId={chapter.id}
+        alt={`${chapter.title} — ${chapter.subtitle}`}
+      />
+
+      {/* Chapter content */}
+      <div className="max-w-5xl mx-auto px-6 md:px-16 lg:px-24">
         {/* Chapter number + date */}
         <div className="reveal flex items-center gap-4 mb-6">
           <span className="font-display text-accent-gold text-sm tracking-[0.3em] uppercase">
@@ -81,7 +88,7 @@ export function ChapterSection({ chapter, projects, isLast }: ChapterSectionProp
 
       {/* Living chapter indicator for Ch6 */}
       {isLast && (
-        <div className="max-w-5xl mx-auto mt-16">
+        <div className="max-w-5xl mx-auto px-6 md:px-16 lg:px-24 mt-16">
           <div className="reveal flex items-center gap-3 text-text-muted text-sm">
             <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent-gold opacity-75" />
@@ -94,7 +101,7 @@ export function ChapterSection({ chapter, projects, isLast }: ChapterSectionProp
 
       {/* Chapter divider */}
       {!isLast && (
-        <div className="max-w-5xl mx-auto mt-24">
+        <div className="max-w-5xl mx-auto px-6 md:px-16 lg:px-24 mt-24">
           <div className="chapter-divider" />
         </div>
       )}
