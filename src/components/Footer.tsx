@@ -23,12 +23,12 @@ export function Footer() {
               style={{ fontSize: "var(--step-0)" }}
             >
               What started as API calls and broken notebooks is turning into
-              real products, real users, real revenue. From LATAM, in public.
+              real products, real users, real revenue. Built from LATAM, now in San Francisco. All in public.
             </p>
 
             <div className="flex flex-wrap gap-4">
               <a
-                href="https://www.linkedin.com/in/irina-velez/?locale=en-US"
+                href="https://www.linkedin.com/in/irina-velez/?locale=en_US"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-2 bg-accent-gold text-bg-deep px-6 py-3 font-mono text-[11px] tracking-[0.12em] uppercase font-medium hover:bg-accent-gold/90 transition-colors duration-300"

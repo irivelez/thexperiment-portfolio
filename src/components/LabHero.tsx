@@ -18,11 +18,17 @@ export function LabHero() {
         snap: { textContent: 1 },
         ease: "power2.out",
       })
+        // Context line
+        .from(
+          ".hero-context",
+          { y: 10, opacity: 0, duration: 0.5 },
+          "-=1.2"
+        )
         // Words reveal
         .from(
           ".hero-word",
           { y: 36, opacity: 0, duration: 0.7, stagger: 0.05 },
-          "-=1.4"
+          "-=0.8"
         )
         // Stats
         .from(
@@ -72,6 +78,11 @@ export function LabHero() {
             25
           </span>
         </div>
+
+        {/* Context line */}
+        <p className="hero-context font-mono text-[11px] tracking-[0.15em] uppercase text-text-muted mb-6">
+          AI experiments by <span className="text-text-secondary">Irina Vélez</span> — from first API call to robots and blockchain agents
+        </p>
 
         {/* Tagline */}
         <div className="mb-8 md:mb-10 overflow-hidden">
