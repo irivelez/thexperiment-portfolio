@@ -1,0 +1,68 @@
+# TheXperiment
+
+> 25 AI experiments by Irina Velez. From first API call to robots and blockchain agents. The lab notebook of an AI entrepreneur building from LATAM, in public.
+
+## Author
+
+- Name: Irina Velez
+- Location: San Francisco (from Colombia)
+- Background: 10+ years cloud architecture (Claro, Nokia, AWS), Master's in Economics (Hanken / Universidad de los Andes)
+- Focus: AI entrepreneurship, multi-agent systems, voice AI, building in public
+- Website: https://thexperiment.dev
+- Personal: https://irinavelez.com
+- LinkedIn: https://www.linkedin.com/in/irina-velez/
+- GitHub: https://github.com/irivelez
+
+## Live Experiments
+
+- [TowerMind](https://github.com/irivelez/towermind): Physical AI concierge robot for Frontier Tower — 3-wheel robot with iPhone, ElevenLabs voice, Claude brain. Built at a hackathon in 24 hours.
+- [PitchPulse](https://pitch-pulse-vmqeaehnja-uc.a.run.app): Voice AI advisory board — pitch your startup in 60 seconds and get roasted by AI personas of Paul Graham, Ben Horowitz, and Marc Andreessen. Gemini Live API.
+- [TechPulse](https://techpulse.lat): Daily AI intelligence briefing for LATAM professionals. Live at techpulse.lat.
+
+## All Experiments (newest first)
+
+### Phase 04: Acceleration (2026—) — San Francisco
+
+- [PitchPulse](https://github.com/irivelez/pitch-pulse): Voice AI advisory board — Gemini Live API, speech-to-speech AI. [Live](https://pitch-pulse-vmqeaehnja-uc.a.run.app)
+- [AgentForge Economy](https://github.com/irivelez/agentforge-economy): Solana hackathon — 5 AI agents buy/sell skills via Metaplex Agent Registry with x402 payments.
+- [TowerMind](https://github.com/irivelez/towermind): Physical AI concierge robot — ElevenLabs + Claude + ROS 2.
+- [TechPulse](https://github.com/irivelez/techpulse): Daily AI intelligence briefing for LATAM. [Live](https://techpulse.lat)
+- [AI Security Workshop](https://github.com/irivelez/offensive-security): 3 hands-on AI attack vector workshops — prompt injection, memory poisoning, MCP tool poisoning.
+- [Geo Borehole Analyzer](https://github.com/irivelez/geo-borehole-analyzer): Multi-agent geoscience tool — two AI expert agents collaborated to build a borehole visualization app.
+
+### Phase 03: Systems (2025) — Multi-agent and building for others
+
+- [Redin](https://github.com/irivelez/redin): WhatsApp bot for building maintenance — first project with a real SMB client. Claude Haiku + Whisper.
+- [AI Signal](https://github.com/irivelez/ai_signal): n8n workflow to curate AI news from Reddit and HN.
+- [LATAM Real Estate Bot](https://github.com/irivelez/inmuebles_col_bot): Telegram bot for real estate listings — n8n + OpenAI + Supabase.
+- [Pet Travel Guide](https://github.com/irivelez/PetTravelGuide): App for international pet travel requirements by country.
+- [LATAM Vessel Tracking](https://github.com/irivelez/tracking_system): Maritime vessel tracking system for LATAM logistics.
+- [LATAM Beer Market Analyst](https://github.com/irivelez/BeerMarket_Analyst): CrewAI-powered market research for the LATAM beer industry.
+- [Delivery Route Optimizer](https://github.com/irivelez/route_optimization): Route optimization for Bogota delivery services.
+- [TheXperiment](https://github.com/irivelez/thexperiment): Built solutions live, every Friday — 7 experiments born from real LinkedIn requests. [Live](https://thexperiment.dev)
+- [Web Search RAG Chat](https://github.com/irivelez/web-search-rag-chat): Enhanced RAG combining PDF analysis with real-time web search.
+- [Lovable Clone](https://github.com/irivelez/lovable-clone): Learning Claude Code by building a real-time streaming code generator with Docker.
+- [Research Crew](https://github.com/irivelez/research_crew): First multi-agent system — Researcher (Perplexity) + Analyst (GPT-4) producing professional reports.
+- [Introduccion a la IA](https://github.com/irivelez/Introduccion-IA): First AI course — interactive HTML apps explaining AI concepts, entirely in Spanish.
+- [TechCompass](https://github.com/irivelez/TechCompass): AI research platform — 5 specialized assistant modes powered by Perplexity AI, focused on telco.
+- [AIFeedbackPulse](https://github.com/irivelez/AIFeedbackPulse): Feedback questionnaire app to understand tech debt from companies.
+
+### Phase 02: First Protocols (2024) — Learning to build
+
+- [My First App](https://github.com/irivelez/My-first-app): First app built with Cursor — consumed the Spotify API.
+- [Knowledge Navigator](https://github.com/irivelez/knowledge_navigator): AI-powered news aggregator — TechCrunch, MIT Tech Review, Ars Technica. BART + Gemma.
+- Ari: First RAG assistant — MongoDB vector search over 19 WEF reports. (Repo archived)
+- [AI Experiments](https://github.com/irivelez/AI-Experiments): Baby steps with OpenAI API. First scripts calling an LLM programmatically.
+
+### Phase 01: The Spark (2023) — Where it started
+
+- [AI Research Paper](https://github.com/irivelez/AI_Research_Paper): Research paper exploring AI as a general-purpose technology driving economic growth. The paper that started everything.
+- [Predicting Poverty in Colombia](https://github.com/irivelez/PS3_Predicting_Poverty): ML models to predict poverty classification using national survey data.
+
+## Key Technologies
+
+Python, TypeScript, Next.js, React, CrewAI, Claude Code, Claude API, OpenAI, Gemini Live API, ElevenLabs, MongoDB, Supabase, Solana, Docker, ROS 2, Streamlit, n8n, Vercel
+
+## Key AI Concepts
+
+Multi-agent systems, RAG, voice AI, embodied AI, agent orchestration, prompt injection, AI-assisted coding, speech-to-speech AI, agent economy, vector search

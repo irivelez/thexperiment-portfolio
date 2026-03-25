@@ -8,13 +8,13 @@
     "one_liner": "Research paper exploring AI as a general-purpose technology driving economic growth, with focus on intangible assets in economic transition.",
     "what_i_learned": "This paper opened my eyes to AI. At Hanken, near the North Pole, I gained access to ArXiv, discovered Hinton, Brynjolfsson, the Stanford AI Index — and realized I was standing in front of something different.",
     "featured": true,
-    "status": "experiment",
+    "status": "shipped",
     "tags": ["research", "economics", "ai-theory"],
     "tech": ["R", "HTML"],
     "key_tools": ["ArXiv", "Stanford AI Index"],
     "ai_concepts": ["AI as general-purpose technology", "economic impact of AI", "intangible assets"],
     "links": {
-      "github": "https://github.com/irivelez/AI_Research_Paper"
+      "github": "https://github.com/irivelez/AI_Research_Paper/blob/main/Document/The%20Role%20of%20AI%20in%20Driving%20Economic%20Growth.pdf"
     }
   },
   {
@@ -62,13 +62,15 @@
     "one_liner": "My first RAG assistant — MongoDB vector search over 19 World Economic Forum reports. I didn't know what I was doing, but it worked.",
     "what_i_learned": "The answers were accurate. I fed it WEF reports and it could synthesize insights across documents. This was my first 'it actually works' moment with AI. The repo is gone, but the memory isn't.",
     "featured": true,
-    "status": "experiment",
+    "status": "shipped",
     "ghost": true,
     "tags": ["rag", "mongodb", "vector-search", "first-milestone"],
     "tech": ["Python", "MongoDB", "Google Genkit"],
     "key_tools": ["MongoDB Atlas", "Vector Search", "Google Genkit"],
     "ai_concepts": ["RAG", "vector embeddings", "semantic search", "document retrieval"],
-    "links": {}
+    "links": {
+      "post": "https://www.linkedin.com/feed/update/urn:li:activity:7210952350876782594/"
+    }
   },
   {
     "id": "my-first-app",
@@ -153,7 +155,7 @@
     "one_liner": "My first AI course — interactive HTML apps explaining fundamental AI concepts, entirely in Spanish.",
     "what_i_learned": "Teaching is the best way to learn. Building this course forced me to actually understand the concepts I'd been using as black boxes.",
     "featured": false,
-    "status": "experiment",
+    "status": "shipped",
     "tags": ["education", "spanish", "ai-fundamentals"],
     "tech": ["HTML", "CSS", "JavaScript"],
     "key_tools": [],
@@ -207,7 +209,7 @@
     "one_liner": "Enhanced RAG app combining PDF analysis with real-time web search. My most starred project.",
     "what_i_learned": "RAG had evolved massively since Ari. This time I understood what I was building. Combining document knowledge with live web data was the unlock.",
     "featured": true,
-    "status": "shipped",
+    "status": "experiment",
     "tags": ["rag", "web-search", "pdf", "nlp"],
     "tech": ["Python"],
     "key_tools": [],
@@ -302,7 +304,7 @@
     "one_liner": "App that finds international pet travel requirements by country. Part of the 7 live experiments.",
     "what_i_learned": "Someone on LinkedIn had this exact problem. I built it in one session. That's the power of asking people what they need.",
     "featured": false,
-    "status": "experiment",
+    "status": "shipped",
     "series": "thexperiment",
     "tags": ["travel", "pets", "regulations", "community-driven"],
     "tech": ["TypeScript"],
@@ -412,14 +414,13 @@
     "one_liner": "Physical AI concierge robot for Frontier Tower — 3-wheel robot with iPhone, ElevenLabs voice, Claude brain. People walk up and talk to the building.",
     "what_i_learned": "Built at a hackathon in 24 hours. Hardware + voice AI + LLM in one weekend. In SF, you can build things that feel like science fiction.",
     "featured": true,
-    "status": "shipped",
+    "status": "active",
     "tags": ["robotics", "voice-ai", "hackathon", "frontier-tower", "sf", "elevenlabs"],
     "tech": ["Next.js", "ElevenLabs", "Claude", "ROS 2", "Raspberry Pi"],
     "key_tools": ["ElevenLabs", "Claude API", "ROS 2", "Vercel"],
     "ai_concepts": ["voice AI", "embodied AI", "conversational agents", "hardware + LLM integration"],
     "links": {
-      "github": "https://github.com/irivelez/towermind",
-      "live": "https://towermind.thexperiment.dev"
+      "github": "https://github.com/irivelez/towermind"
     }
   },
   {

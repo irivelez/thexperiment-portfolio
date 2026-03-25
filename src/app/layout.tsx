@@ -1,36 +1,117 @@
 import type { Metadata } from "next";
-import { Inter, Space_Grotesk } from "next/font/google";
+import { Newsreader, Manrope, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
+import projectsData from "@/data/projects.json";
 
-const inter = Inter({
+const newsreader = Newsreader({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-inter",
+  variable: "--font-newsreader",
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const manrope = Manrope({
   subsets: ["latin", "latin-ext"],
-  variable: "--font-space-grotesk",
+  variable: "--font-manrope",
+  display: "swap",
+});
+
+const plexMono = IBM_Plex_Mono({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  variable: "--font-plex-mono",
   display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "TheXperiment — Irina Vélez",
+  title: "TheXperiment — The Lab",
   description:
-    "From corporate engineer to AI entrepreneur. 25+ experiments, 5 chapters, one story. Building the first AI-driven business from LATAM, in public.",
+    "25 AI experiments by Irina Velez. From first API call to robots and blockchain agents. The lab notebook of an AI entrepreneur building from LATAM.",
+  authors: [{ name: "Irina Velez", url: "https://irinavelez.com" }],
   openGraph: {
-    title: "TheXperiment — Irina Vélez",
+    title: "TheXperiment — The Lab",
     description:
-      "From corporate engineer to AI entrepreneur. The origin story of a movement.",
+      "25 AI experiments. The ones that shipped. The ones that didn't. All of them.",
     url: "https://thexperiment.dev",
     siteName: "TheXperiment",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "TheXperiment — Irina Vélez",
+    title: "TheXperiment — The Lab",
     description:
-      "From corporate engineer to AI entrepreneur. 25+ experiments, one story.",
+      "25 AI experiments. The ones that shipped. The ones that didn't. All of them.",
+  },
+  alternates: {
+    canonical: "https://thexperiment.dev",
+  },
+};
+
+// JSON-LD structured data for AI agents
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "CollectionPage",
+  name: "TheXperiment",
+  url: "https://thexperiment.dev",
+  description:
+    "25 AI experiments by Irina Velez. From first API call to robots and blockchain agents.",
+  author: {
+    "@type": "Person",
+    name: "Irina Velez",
+    url: "https://irinavelez.com",
+    jobTitle: "AI Entrepreneur",
+    knowsAbout: [
+      "Artificial Intelligence",
+      "Multi-Agent Systems",
+      "Cloud Architecture",
+      "Voice AI",
+      "RAG Systems",
+      "AI Agent Development",
+    ],
+    alumniOf: [
+      {
+        "@type": "CollegeOrUniversity",
+        name: "Hanken School of Economics",
+      },
+      {
+        "@type": "CollegeOrUniversity",
+        name: "Universidad de los Andes",
+      },
+    ],
+    sameAs: [
+      "https://www.linkedin.com/in/irina-velez/",
+      "https://github.com/irivelez",
+    ],
+  },
+  mainEntity: {
+    "@type": "ItemList",
+    numberOfItems: projectsData.length,
+    itemListElement: projectsData.map(
+      (
+        p: {
+          name: string;
+          one_liner: string;
+          date: string;
+          status: string;
+          tech: string[];
+          ai_concepts: string[];
+          links: { github?: string; live?: string };
+        },
+        i: number
+      ) => ({
+        "@type": "ListItem",
+        position: i + 1,
+        item: {
+          "@type": "CreativeWork",
+          name: p.name,
+          description: p.one_liner,
+          dateCreated: p.date,
+          creator: { "@type": "Person", name: "Irina Velez" },
+          keywords: [...p.tech, ...p.ai_concepts],
+          ...(p.links.github && { codeRepository: p.links.github }),
+          ...(p.links.live && { url: p.links.live }),
+        },
+      })
+    ),
   },
 };
 
@@ -42,8 +123,14 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} antialiased`}
+      className={`${newsreader.variable} ${manrope.variable} ${plexMono.variable} antialiased`}
     >
+      <head>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        />
+      </head>
       <body>{children}</body>
     </html>
   );
