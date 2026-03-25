@@ -19,11 +19,17 @@ export function Footer() {
             </h2>
 
             <p
-              className="text-text-secondary leading-relaxed mb-10 max-w-lg"
+              className="text-text-secondary leading-relaxed mb-4 max-w-lg"
               style={{ fontSize: "var(--step-0)" }}
             >
-              What started as API calls and broken notebooks is turning into
-              real products, real users, real revenue. Built from LATAM, now in San Francisco. All in public.
+              25 experiments. 3 live products. From a research paper near the
+              North Pole to building robots in San Francisco.
+            </p>
+            <p
+              className="text-text-primary leading-relaxed mb-10 max-w-lg font-display italic"
+              style={{ fontSize: "var(--step-0)" }}
+            >
+              If you&apos;re building with AI — or figuring out how — let&apos;s talk.
             </p>
 
             <div className="flex flex-wrap gap-4">
@@ -33,7 +39,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="group inline-flex items-center gap-2 bg-accent-gold text-bg-deep px-6 py-3 font-mono text-[11px] tracking-[0.12em] uppercase font-medium hover:bg-accent-gold/90 transition-colors duration-300"
               >
-                Follow on LinkedIn
+                Connect on LinkedIn
                 <svg
                   width="11"
                   height="11"
@@ -52,7 +58,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 border border-text-muted/40 text-text-secondary px-6 py-3 font-mono text-[11px] tracking-[0.12em] uppercase hover:border-text-secondary hover:text-text-primary transition-colors duration-300"
               >
-                GitHub
+                See the code
                 <svg
                   width="11"
                   height="11"
